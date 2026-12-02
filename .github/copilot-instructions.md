@@ -105,6 +105,10 @@ rebuild with `docker-compose -f docker-compose.yml up --build`).
   `en.yml`, same `%{…}` placeholders (`test/unit/locale_files_test.rb` enforces it).
 - Docs bilingual: `README.md` / `CHANGELOG.md` are authoritative, `README.de.md` /
   `CHANGELOG.de.md` are the German mirror — update both for every user-facing change.
+- Credit outside contributors: when a PR from outside the team adds a feature, a translation
+  or a fix, its CHANGELOG entry ends with `Contributed by [@login](https://github.com/login).`
+  (DE: `Beigetragen von …`) and links its issue and PR, so the release notes carry the credit. A
+  merged outside PR without an entry gets one in the next release at the latest.
 - "expert" (the company) is always lowercase in user-facing text — the admin menu entry,
   labels, README, CHANGELOG. Never "Expert", not even at the start of a label. Code
   identifiers keep normal casing (`ExpertMetricsCounter`, `expert_metrics_counters`).
